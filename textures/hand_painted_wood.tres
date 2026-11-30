@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkno18470yyfq"]
+
+[ext_resource type="Texture2D" uid="uid://dbblier6iab60" path="res://textures/hand_painted_wood.png" id="1_piuj5"]
+
+[resource]
+albedo_texture = ExtResource("1_piuj5")
+metallic_specular = 0.0
+texture_filter = 2

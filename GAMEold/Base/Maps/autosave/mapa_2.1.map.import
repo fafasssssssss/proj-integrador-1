@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="QuakeMapFile"
+uid="uid://dhoyc0owpb1gi"
+path="res://.godot/imported/mapa_2.1.map-32a321ffd1fb204c79e7c1ca7482ed2a.tres"
+
+[deps]
+
+source_file="res://GAMEold/Base/Maps/autosave/mapa_2.1.map"
+dest_files=["res://.godot/imported/mapa_2.1.map-32a321ffd1fb204c79e7c1ca7482ed2a.tres"]
+
+[params]
+

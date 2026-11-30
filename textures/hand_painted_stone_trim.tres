@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c23088ur160ic"]
+
+[ext_resource type="Texture2D" uid="uid://b0ctefxnd7u51" path="res://textures/hand_painted_stone_trim.png" id="1_mjlkt"]
+
+[resource]
+albedo_texture = ExtResource("1_mjlkt")
+metallic_specular = 0.0
+texture_filter = 2

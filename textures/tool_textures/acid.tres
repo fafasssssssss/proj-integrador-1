@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ctwmoncpih2k4"]
+
+[ext_resource type="Texture2D" uid="uid://bp4udi8kbbqo5" path="res://textures/tool_textures/acid.png" id="1_5beeo"]
+
+[resource]
+albedo_texture = ExtResource("1_5beeo")
+metallic_specular = 0.0
+texture_filter = 2

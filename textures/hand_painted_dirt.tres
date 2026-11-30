@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ceuieel1pbh5w"]
+
+[ext_resource type="Texture2D" uid="uid://c6wtvlnkbseno" path="res://textures/hand_painted_dirt.png" id="1_5klve"]
+
+[resource]
+albedo_texture = ExtResource("1_5klve")
+metallic_specular = 0.0
+texture_filter = 2
